@@ -1,0 +1,14 @@
+D:\.net\ASP.NET Core\LogicDemo\bin\Debug\net8.0\LogicDemo.exe
+D:\.net\ASP.NET Core\LogicDemo\bin\Debug\net8.0\LogicDemo.deps.json
+D:\.net\ASP.NET Core\LogicDemo\bin\Debug\net8.0\LogicDemo.runtimeconfig.json
+D:\.net\ASP.NET Core\LogicDemo\bin\Debug\net8.0\LogicDemo.dll
+D:\.net\ASP.NET Core\LogicDemo\bin\Debug\net8.0\LogicDemo.pdb
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.GeneratedMSBuildEditorConfig.editorconfig
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.AssemblyInfoInputs.cache
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.AssemblyInfo.cs
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.csproj.CoreCompileInputs.cache
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.dll
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\refint\LogicDemo.dll
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.pdb
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\LogicDemo.genruntimeconfig.cache
+D:\.net\ASP.NET Core\LogicDemo\obj\Debug\net8.0\ref\LogicDemo.dll
